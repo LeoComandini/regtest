@@ -1,6 +1,7 @@
 x-services:
   base-scripts: &base-scripts
     image: ${SCRIPTS_IMAGE}
+    user: '${UID:-1000}:${GID:-1000}'
     volumes:
       - bitcoin-data:/root/.bitcoin
       - elements-data:/root/.elements
